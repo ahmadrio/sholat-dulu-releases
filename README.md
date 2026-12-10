@@ -1,8 +1,9 @@
-<p align="center"><img src="icon.png" width="128" alt="Ikon Sholat Dulu"></p>
+<p align="center"><img src="social-preview.png" width="100%" alt="Sholat Dulu: berhenti sejenak saat masuk waktu sholat"></p>
 
 <h1 align="center">Sholat Dulu</h1>
 
-<p align="center">App menu bar macOS yang mengajak berhenti kerja saat masuk waktu sholat.</p>
+<p align="center">App menu bar macOS yang mengajak berhenti kerja saat masuk waktu sholat.<br>
+<a href="../../releases/latest"><b>⬇ Unduh versi terbaru</b></a></p>
 
 Saat waktu sholat tiba, layar dikunci beberapa menit (default 5 menit) dengan latar hijau dan azan. Selama terkunci, keyboard, mouse, dan trackpad tidak berfungsi. Satu-satunya pengecualian adalah tombol volume, supaya azan bisa dikecilkan atau dibisukan.
 
