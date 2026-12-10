@@ -63,6 +63,12 @@ Rekaman di bawah ini boleh dipakai bebas sesuai lisensinya. Klik **MP3** untuk m
 
 Cari lebih banyak di [Wikimedia Commons: kategori Adhan](https://commons.wikimedia.org/wiki/Category:Adhan) atau di [Freesound](https://freesound.org/search/?q=adhan) (cek lisensi tiap file; pilih CC0 atau CC BY).
 
+### Sumber lain (tanpa lisensi jelas)
+
+- [IslamDownload: Download Adzan Terbaik (HQ)](https://islamdownload.net/125577-download-adzan-terbaik-hq.html): 32 MP3 dari berbagai negara dan muazin (Makkah, Madinah, Mesir, Mishary Alafasy, dan lain-lain).
+
+Rekaman di sumber ini **tidak berlisensi bebas**: situsnya tidak mencantumkan lisensi maupun sumber asli, dan sebagian besar rekaman muazin terkenal punya hak cipta. Pakai hanya untuk pemakaian pribadi (impor ke **Azan sendiri**), jangan dibagikan ulang.
+
 Catatan:
 - Lisensi dan status "karya sendiri" berasal dari keterangan pengunggahnya di Wikimedia Commons. Kualitas rekaman bervariasi; dengarkan dulu sebelum dipakai.
 - Untuk pemakaian pribadi di app, cukup impor. Kalau membagikan ulang rekamannya, cantumkan nama pembuat dan lisensinya (CC BY / CC BY-SA). Kredit rekaman bawaan ada di app: **Pengaturan → Azan → Kredit & lisensi rekaman bawaan…**.
