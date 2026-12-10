@@ -24,11 +24,13 @@ Repo ini **hanya berisi rilis app**. Unduh versi terbaru di halaman [Releases](.
 1. Unduh `SholatDulu-x.y.z.zip` dari [Releases](../../releases/latest), lalu buka zip-nya.
 2. Pindahkan **Sholat Dulu.app** ke folder **Applications**.
 3. App belum dinotarisasi Apple, jadi macOS memblokirnya saat pertama kali dibuka. Pilih salah satu cara berikut:
-   - Klik kanan app → **Open** → **Open**.
-   - Atau jalankan di Terminal:
+   - **macOS 15 Sequoia atau lebih baru**: buka app sekali sampai muncul peringatan, lalu klik **Done**. Buka Pengaturan Sistem → Privasi & Keamanan, gulir ke bagian **Security**, klik **Open Anyway**, lalu masukkan kata sandi Mac atau Touch ID. Setelah itu buka app lagi dan pilih **Open Anyway**. Cara klik kanan → Open sudah tidak berlaku di versi ini.
+   - **macOS 13 Ventura dan 14 Sonoma**: klik kanan app → **Open** → **Open**.
+   - **Semua versi**: jalankan perintah ini di Terminal, lalu buka app seperti biasa.
      ```bash
      xattr -dr com.apple.quarantine "/Applications/Sholat Dulu.app"
      ```
+   Langkah ini cukup sekali. Pembukaan berikutnya tidak diblokir lagi.
 4. Ikuti layar sambutan yang muncul:
    - **Accessibility (wajib)**: Pengaturan Sistem → Privasi & Keamanan → Accessibility → nyalakan *Sholat Dulu*.
    - **Notifikasi**: pilih *Allow*.
