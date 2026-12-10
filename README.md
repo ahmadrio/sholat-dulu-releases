@@ -1,0 +1,54 @@
+<p align="center"><img src="icon.png" width="128" alt="Ikon Sholat Dulu"></p>
+
+<h1 align="center">Sholat Dulu</h1>
+
+<p align="center">App menu bar macOS yang mengajak berhenti kerja saat masuk waktu sholat.</p>
+
+Saat waktu sholat tiba, layar dikunci beberapa menit (default 5 menit) dengan latar hijau dan azan. Selama terkunci, keyboard, mouse, dan trackpad tidak berfungsi. Satu-satunya pengecualian adalah tombol volume, supaya azan bisa dikecilkan atau dibisukan.
+
+Repo ini **hanya berisi rilis app**. Unduh versi terbaru di halaman [Releases](../../releases/latest).
+
+## Fitur
+
+- **Jadwal sholat offline** metode Kemenag RI.
+  - Pilihan 11 kota di Indonesia, atau isi lintang dan bujur sendiri.
+  - Koreksi −5…+5 menit per sholat, supaya bisa disamakan dengan jadwal masjid setempat.
+- **Menu bar** menampilkan sholat berikutnya, misalnya `Ashar 14:51`.
+- **Pengingat** beberapa menit sebelum azan.
+- **Mode Meeting**: saat mikrofon atau kamera sedang dipakai, layar tidak dikunci; cukup muncul banner.
+- **Tampilan bisa diatur**: latar warna, foto, atau siluet masjid, plus logo sendiri.
+
+## Pasang
+
+1. Unduh `SholatDulu-x.y.z.zip` dari [Releases](../../releases/latest), lalu buka zip-nya.
+2. Pindahkan **Sholat Dulu.app** ke folder **Applications**.
+3. App belum dinotarisasi Apple, jadi macOS memblokirnya saat pertama kali dibuka. Pilih salah satu cara berikut:
+   - Klik kanan app → **Open** → **Open**.
+   - Atau jalankan di Terminal:
+     ```bash
+     xattr -dr com.apple.quarantine "/Applications/Sholat Dulu.app"
+     ```
+4. Ikuti layar sambutan yang muncul:
+   - **Accessibility (wajib)**: Pengaturan Sistem → Privasi & Keamanan → Accessibility → nyalakan *Sholat Dulu*.
+   - **Notifikasi**: pilih *Allow*.
+   - **Jalankan saat login**: biarkan menyala.
+
+Butuh macOS 13 Ventura atau lebih baru.
+
+### Suara azan
+
+Rekaman azan **tidak disertakan** karena hak cipta. Siapkan file MP3, M4A, atau WAV sendiri, lalu impor lewat **Pengaturan → Azan → Impor file…**. Setiap pilihan azan bisa punya file khusus Subuh. Kalau belum ada file azan, app memutar suara sistem.
+
+## Penting dibaca
+
+- Untuk mencoba, pakai menu **Tes layar kunci (10 detik)**.
+- Tidak ada tombol atau kata sandi rahasia untuk keluar dari layar kunci.
+- Input pasti kembali normal paling lambat 30 detik setelah durasi kunci habis. Durasi kunci maksimal 15 menit.
+- Keadaan darurat: tahan tombol power untuk mematikan Mac.
+- Menutup laptop tidak membatalkan kunci, tapi waktu selama tidur ikut mengurangi timer.
+
+## Hapus
+
+1. Keluar dari app lewat menu bar → **Keluar**.
+2. Hapus `/Applications/Sholat Dulu.app` dan folder `~/Library/Application Support/SholatDulu`.
+3. Hapus entri *Sholat Dulu* di Pengaturan Sistem → Accessibility dan Item Login.
