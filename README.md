@@ -16,6 +16,7 @@ Repo ini **hanya berisi rilis app**. Unduh versi terbaru di halaman [Releases](.
   - Koreksi −5…+5 menit per sholat, supaya bisa disamakan dengan jadwal masjid setempat.
 - **Menu bar** menampilkan sholat berikutnya, misalnya `Ashar 14:51`.
 - **Pengingat** beberapa menit sebelum azan.
+- **3 azan bawaan** berlisensi bebas yang langsung siap (mulai 0.3.0), plus **Azan sendiri** untuk file pilihanmu.
 - **Mode Meeting**: saat mikrofon atau kamera sedang dipakai, layar tidak dikunci; cukup muncul banner.
 - **Tampilan bisa diatur**: latar warna, foto, atau siluet masjid (default: siluet masjid di atas hijau tua), plus logo sendiri.
 - **Pembaruan dalam app** (mulai 0.2.0): app memeriksa versi baru sekali sehari, atau lewat menu bar → **Periksa pembaruan…**. Pembaruan hanya dipasang setelah kamu setujui, tidak pernah saat layar terkunci, dan hanya kalau tanda tangannya cocok dengan app yang terpasang.
@@ -39,11 +40,32 @@ Repo ini **hanya berisi rilis app**. Unduh versi terbaru di halaman [Releases](.
 
 Butuh macOS 13 Ventura atau lebih baru.
 
-Pengguna versi 0.1.0: unduh dan pasang 0.2.0 secara manual sekali (timpa app lama di Applications). Pembaruan berikutnya bisa dipasang langsung dari app.
+Pengguna versi 0.1.0: unduh dan pasang versi terbaru secara manual sekali (timpa app lama di Applications). Pembaruan berikutnya bisa dipasang langsung dari app.
 
 ### Suara azan
 
-Rekaman azan **tidak disertakan** karena hak cipta. Siapkan file MP3, M4A, atau WAV sendiri, lalu impor lewat **Pengaturan → Azan → Impor file…**. Setiap pilihan azan bisa punya file khusus Subuh. Kalau belum ada file azan, app memutar suara sistem.
+App sudah membawa **3 azan bawaan** berlisensi bebas yang langsung bisa dipakai: **Azan Masjid Nabawi** (default), **Azan Indah**, dan **Azan Andrewler**. Pilih di **Pengaturan → Azan**, lalu tekan *Putar contoh* untuk mendengarkan.
+
+Mau azan lain? Pakai **Azan sendiri**: impor file MP3, M4A, atau WAV (bisa juga file khusus Subuh). File yang diimpor bisa dihapus lagi kapan saja. Rekaman azan populer seperti Makkah atau Mishary Alafasy punya hak cipta, jadi tidak disertakan; unduh sendiri dari sumber yang kamu percaya untuk pemakaian pribadi.
+
+### Azan berlisensi bebas yang bisa diunduh sendiri
+
+Rekaman di bawah ini boleh dipakai bebas sesuai lisensinya. Klik **MP3** untuk mengunduh langsung, lalu impor lewat **Pengaturan → Azan → Azan sendiri → Impor file…**.
+
+| Azan | Durasi | Lisensi | Unduh |
+|---|---|---|---|
+| Masjid Nabawi, rekaman lapangan oleh ejaz215 *(bawaan)* | 3:07 | CC BY 3.0 | [halaman](https://commons.wikimedia.org/wiki/File:33937_ejaz215_call-to-prayer-from-the-prophet-s-mo.ogg) · [MP3](https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7c/33937_ejaz215_call-to-prayer-from-the-prophet-s-mo.ogg/33937_ejaz215_call-to-prayer-from-the-prophet-s-mo.ogg.mp3) |
+| *Beautiful adhan* oleh Adam-synagda *(bawaan "Azan Indah")* | 2:34 | CC0 | [halaman](https://commons.wikimedia.org/wiki/File:Beautiful_adhan.ogg) · [MP3](https://upload.wikimedia.org/wikipedia/commons/transcoded/b/b0/Beautiful_adhan.ogg/Beautiful_adhan.ogg.mp3) |
+| *Azan* oleh Andrewler *(bawaan)* | 3:03 | CC BY-SA 4.0 | [halaman](https://commons.wikimedia.org/wiki/File:Azan.ogg) · [MP3](https://upload.wikimedia.org/wikipedia/commons/transcoded/8/86/Azan.ogg/Azan.ogg.mp3) |
+| *Adhan* oleh Aishatu98 | 0:42 | CC0 | [halaman](https://commons.wikimedia.org/wiki/File:Adhan.ogg) · [MP3](https://upload.wikimedia.org/wikipedia/commons/transcoded/e/e7/Adhan.ogg/Adhan.ogg.mp3) |
+| *Call to prayer* oleh Isaacayodele32 | 1:05 | CC BY-SA 4.0 | [halaman](https://commons.wikimedia.org/wiki/File:Call_to_prayer.ogg) · [MP3](https://upload.wikimedia.org/wikipedia/commons/transcoded/6/68/Call_to_prayer.ogg/Call_to_prayer.ogg.mp3) |
+| Masjid Hassan II, Casablanca — rekaman lapangan oleh Fraguando (ada suara sekitar) | 2:56 | CC BY-SA 4.0 | [halaman](https://commons.wikimedia.org/wiki/File:Llamada_a_oraci%C3%B3n_Mezquita_Hassan_II.wav) · [MP3](https://upload.wikimedia.org/wikipedia/commons/transcoded/9/9c/Llamada_a_oraci%C3%B3n_Mezquita_Hassan_II.wav/Llamada_a_oraci%C3%B3n_Mezquita_Hassan_II.wav.mp3) |
+
+Cari lebih banyak di [Wikimedia Commons: kategori Adhan](https://commons.wikimedia.org/wiki/Category:Adhan) atau di [Freesound](https://freesound.org/search/?q=adhan) (cek lisensi tiap file; pilih CC0 atau CC BY).
+
+Catatan:
+- Lisensi dan status "karya sendiri" berasal dari keterangan pengunggahnya di Wikimedia Commons. Kualitas rekaman bervariasi; dengarkan dulu sebelum dipakai.
+- Untuk pemakaian pribadi di app, cukup impor. Kalau membagikan ulang rekamannya, cantumkan nama pembuat dan lisensinya (CC BY / CC BY-SA). Kredit rekaman bawaan ada di app: **Pengaturan → Azan → Kredit & lisensi rekaman bawaan…**.
 
 ## Penting dibaca
 
