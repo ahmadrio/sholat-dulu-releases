@@ -17,7 +17,8 @@ Repo ini **hanya berisi rilis app**. Unduh versi terbaru di halaman [Releases](.
 - **Menu bar** menampilkan sholat berikutnya, misalnya `Ashar 14:51`.
 - **Pengingat** beberapa menit sebelum azan.
 - **Mode Meeting**: saat mikrofon atau kamera sedang dipakai, layar tidak dikunci; cukup muncul banner.
-- **Tampilan bisa diatur**: latar warna, foto, atau siluet masjid, plus logo sendiri.
+- **Tampilan bisa diatur**: latar warna, foto, atau siluet masjid (default: siluet masjid di atas hijau tua), plus logo sendiri.
+- **Pembaruan dalam app** (mulai 0.2.0): app memeriksa versi baru sekali sehari, atau lewat menu bar → **Periksa pembaruan…**. Pembaruan hanya dipasang setelah kamu setujui, tidak pernah saat layar terkunci, dan hanya kalau tanda tangannya cocok dengan app yang terpasang.
 
 ## Pasang
 
@@ -37,6 +38,8 @@ Repo ini **hanya berisi rilis app**. Unduh versi terbaru di halaman [Releases](.
    - **Jalankan saat login**: biarkan menyala.
 
 Butuh macOS 13 Ventura atau lebih baru.
+
+Pengguna versi 0.1.0: unduh dan pasang 0.2.0 secara manual sekali (timpa app lama di Applications). Pembaruan berikutnya bisa dipasang langsung dari app.
 
 ### Suara azan
 
