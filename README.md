@@ -20,6 +20,8 @@ Repo ini **hanya berisi rilis app**. Unduh versi terbaru di halaman [Releases](.
 - **Mode Meeting**: saat mikrofon atau kamera sedang dipakai, layar tidak dikunci; cukup muncul banner.
 - **Tampilan bisa diatur**: latar warna, foto, atau siluet masjid (default: siluet masjid di atas hijau tua), plus logo sendiri.
 - **Pembaruan dalam app** (mulai 0.2.0): app memeriksa versi baru sekali sehari, atau lewat menu bar → **Periksa pembaruan…**. Pembaruan hanya dipasang setelah kamu setujui, tidak pernah saat layar terkunci, dan hanya kalau tanda tangannya cocok dengan app yang terpasang.
+  - Mulai 0.3.1, versi baru diumumkan lewat **banner kecil dengan tombol *Pasang…*** di pojok kanan atas, ditambah notifikasi yang bisa diklik. Pengingat diulang setiap hari sampai dipasang, dan tidak muncul saat meeting atau layar terkunci.
+- **Pintasan standar & VoiceOver** (mulai 0.3.1): ⌘C, ⌘V, ⌘Z di kolom isian, ⌘W untuk menutup dan ⌘, untuk membuka Pengaturan. Slider, pilihan azan, jadwal di menu bar, banner, dan layar kunci dibacakan VoiceOver.
 
 ## Pasang
 
@@ -40,7 +42,12 @@ Repo ini **hanya berisi rilis app**. Unduh versi terbaru di halaman [Releases](.
 
 Butuh macOS 13 Ventura atau lebih baru.
 
-Pengguna versi 0.1.0: unduh dan pasang versi terbaru secara manual sekali (timpa app lama di Applications). Pembaruan berikutnya bisa dipasang langsung dari app.
+### Memperbarui
+
+- **Versi 0.2.0 atau lebih baru**: menu bar → **Pasang pembaruan** (atau **Periksa pembaruan…** kalau belum muncul). Pengaturan, file azan, dan izin tetap.
+- **Versi 0.1.0**: unduh dan pasang versi terbaru secara manual sekali (timpa app lama di Applications). Pembaruan berikutnya bisa dipasang langsung dari app.
+
+> **Pengguna 0.3.0 disarankan segera memperbarui ke 0.3.1.** Di 0.3.0, menekan Caps Lock saat layar terkunci bisa membuat app tertutup sendiri di macOS terbaru, sehingga kunci selesai lebih awal dan app hilang dari menu bar.
 
 ### Suara azan
 
