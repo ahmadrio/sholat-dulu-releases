@@ -14,11 +14,11 @@ Repo ini **hanya berisi rilis app**. Unduh versi terbaru di halaman [Releases](.
 - **Jadwal sholat offline** metode Kemenag RI.
   - Pilihan 11 kota di Indonesia, atau isi lintang dan bujur sendiri.
   - Koreksi −5…+5 menit per sholat, supaya bisa disamakan dengan jadwal masjid setempat.
-- **Menu bar** menampilkan sholat berikutnya, misalnya `Ashar 14:51`.
+- **Menu bar** menampilkan ikon bulan dan sholat berikutnya, misalnya `Ashar 14:51`. Gaya bisa dipilih (mulai 0.4.0): lengkap dengan hitung mundur, ringkas, hitung mundur saja, atau ikon saja. Arahkan kursor ke ikon untuk info lengkap.
 - **Pengingat** beberapa menit sebelum azan.
 - **3 azan bawaan** berlisensi bebas yang langsung siap (mulai 0.3.0), plus **Azan sendiri** untuk file pilihanmu.
 - **Mode Meeting**: saat mikrofon atau kamera sedang dipakai, layar tidak dikunci; cukup muncul banner.
-- **Tampilan bisa diatur**: latar warna, foto, atau siluet masjid (default: siluet masjid di atas hijau tua), plus logo sendiri.
+- **Tampilan bisa diatur**: latar warna, foto, atau siluet masjid (default: siluet masjid di atas hijau Islami), plus logo sendiri.
 - **Pembaruan dalam app** (mulai 0.2.0): app memeriksa versi baru sekali sehari, atau lewat menu bar → **Periksa pembaruan…**. Pembaruan hanya dipasang setelah kamu setujui, tidak pernah saat layar terkunci, dan hanya kalau tanda tangannya cocok dengan app yang terpasang.
   - Mulai 0.3.1, versi baru diumumkan lewat **banner kecil dengan tombol *Pasang…*** di pojok kanan atas, ditambah notifikasi yang bisa diklik. Pengingat diulang setiap hari sampai dipasang, dan tidak muncul saat meeting atau layar terkunci.
 - **Pintasan standar & VoiceOver** (mulai 0.3.1): ⌘C, ⌘V, ⌘Z di kolom isian, ⌘W untuk menutup dan ⌘, untuk membuka Pengaturan. Slider, pilihan azan, jadwal di menu bar, banner, dan layar kunci dibacakan VoiceOver.
