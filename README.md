@@ -17,7 +17,8 @@ Repo ini **hanya berisi rilis app**. Unduh versi terbaru di halaman [Releases](.
 - **Menu bar** menampilkan ikon bulan dan sholat berikutnya, misalnya `Ashar 14:51`. Gaya bisa dipilih (mulai 0.4.0): lengkap dengan hitung mundur, ringkas, hitung mundur saja, atau ikon saja. Arahkan kursor ke ikon untuk info lengkap.
 - **Pengingat** beberapa menit sebelum azan.
 - **3 azan bawaan** berlisensi bebas yang langsung siap (mulai 0.3.0), plus **Azan sendiri** untuk file pilihanmu.
-- **Mode Meeting**: saat mikrofon atau kamera sedang dipakai, layar tidak dikunci; cukup muncul banner.
+- **Mode Meeting**: saat ada app yang merekam dari mikrofon (misalnya Zoom atau Meet) atau kamera menyala, layar tidak dikunci; cukup muncul banner yang menyebut app-nya. Mendengarkan musik lewat AirPods/headset tidak dihitung, dan app tertentu (misalnya Discord) bisa dikecualikan di Pengaturan → Meeting (mulai 0.4.1, macOS 14+).
+- **Musik dijeda saat azan** (mulai 0.4.1): Musik, Spotify, dan musik/video di browser dijeda sebelum azan. Musik dan Spotify butuh izin sekali di Pengaturan → Azan.
 - **Tampilan bisa diatur**: latar warna, foto, atau siluet masjid (default: siluet masjid di atas hijau Islami), plus logo sendiri.
 - **Pembaruan dalam app** (mulai 0.2.0): app memeriksa versi baru sekali sehari, atau lewat menu bar → **Periksa pembaruan…**. Pembaruan hanya dipasang setelah kamu setujui, tidak pernah saat layar terkunci, dan hanya kalau tanda tangannya cocok dengan app yang terpasang.
   - Mulai 0.3.1, versi baru diumumkan lewat **banner kecil dengan tombol *Pasang…*** di pojok kanan atas, ditambah notifikasi yang bisa diklik. Pengingat diulang setiap hari sampai dipasang, dan tidak muncul saat meeting atau layar terkunci.
