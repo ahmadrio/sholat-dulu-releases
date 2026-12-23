@@ -12,13 +12,17 @@ Repo ini **hanya berisi rilis app**. Unduh versi terbaru di halaman [Releases](.
 ## Fitur
 
 - **Jadwal sholat offline** metode Kemenag RI.
-  - Pilihan 11 kota di Indonesia, atau isi lintang dan bujur sendiri.
+  - **Lokasi otomatis** (mulai 0.5.0): jadwal mengikuti kota tempat kamu berada, dengan tombol **Deteksi ulang** di Pengaturan → Jadwal.
+  - Atau pilih sendiri: cari nama tempat, pilih dari 11 kota di Indonesia, atau isi lintang dan bujur.
+  - Privasi: app hanya menyimpan perkiraan lokasi (sekitar 1 km). Perkiraan itu dan teks pencarian dikirim ke layanan peta Apple untuk mengambil nama tempat. Kalau tidak mau, pilih kota dari daftar.
   - Koreksi −5…+5 menit per sholat, supaya bisa disamakan dengan jadwal masjid setempat.
-- **Menu bar** menampilkan ikon bulan dan sholat berikutnya, misalnya `Ashar 14:51`. Gaya bisa dipilih (mulai 0.4.0): lengkap dengan hitung mundur, ringkas, hitung mundur saja, atau ikon saja. Arahkan kursor ke ikon untuk info lengkap.
+- **Menu bar** menampilkan ikon bulan dan sholat berikutnya, misalnya `Ashar 14:51`. Gaya bisa dipilih (mulai 0.4.0): lengkap dengan hitung mundur, ringkas, hitung mundur saja (`2j 17m`), atau ikon saja. Arahkan kursor ke ikon untuk info lengkap.
 - **Pengingat** beberapa menit sebelum azan.
 - **3 azan bawaan** berlisensi bebas yang langsung siap (mulai 0.3.0), plus **Azan sendiri** untuk file pilihanmu.
 - **Mode Meeting**: saat ada app yang merekam dari mikrofon (misalnya Zoom atau Meet) atau kamera menyala, layar tidak dikunci; cukup muncul banner yang menyebut app-nya. Mendengarkan musik lewat AirPods/headset tidak dihitung, dan app tertentu (misalnya Discord) bisa dikecualikan di Pengaturan → Meeting (mulai 0.4.1, macOS 14+).
-- **Musik dijeda saat azan** (mulai 0.4.1): Musik, Spotify, dan musik/video di browser dijeda sebelum azan. Musik dan Spotify butuh izin sekali di Pengaturan → Azan.
+- **Semua media berhenti saat azan** (mulai 0.5.0): YouTube, musik, dan video dijeda dari app apa pun, lalu tidak diputar lagi otomatis setelah layar terbuka.
+  - Kalau beberapa app memutar media bersamaan, yang tidak terjeda bisa dibisukan sampai layar terbuka. Aktifkan sekali di Pengaturan → Izin → **Perekaman Audio Sistem** (macOS 14.2+). Tidak ada suara yang direkam atau disimpan.
+  - Izin Musik dan Spotify di Pengaturan → Azan memastikan keduanya ikut dijeda.
 - **Tampilan bisa diatur**: latar warna, foto, atau siluet masjid (default: siluet masjid di atas hijau Islami), plus logo sendiri.
 - **Pembaruan dalam app** (mulai 0.2.0): app memeriksa versi baru sekali sehari, atau lewat menu bar → **Periksa pembaruan…**. Pembaruan hanya dipasang setelah kamu setujui, tidak pernah saat layar terkunci, dan hanya kalau tanda tangannya cocok dengan app yang terpasang.
   - Mulai 0.3.1, versi baru diumumkan lewat **banner kecil dengan tombol *Pasang…*** di pojok kanan atas, ditambah notifikasi yang bisa diklik. Pengingat diulang setiap hari sampai dipasang, dan tidak muncul saat meeting atau layar terkunci.
@@ -39,6 +43,7 @@ Repo ini **hanya berisi rilis app**. Unduh versi terbaru di halaman [Releases](.
 4. Ikuti layar sambutan yang muncul:
    - **Accessibility (wajib)**: Pengaturan Sistem → Privasi & Keamanan → Accessibility → nyalakan *Sholat Dulu*.
    - **Notifikasi**: pilih *Allow*.
+   - **Lokasi (opsional)**: klik **Izinkan lokasi…** supaya jadwal mengikuti kotamu, atau pilih kota sendiri di Pengaturan → Jadwal.
    - **Jalankan saat login**: biarkan menyala.
 
 Butuh macOS 13 Ventura atau lebih baru.
