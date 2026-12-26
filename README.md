@@ -19,7 +19,8 @@ Repo ini **hanya berisi rilis app**. Unduh versi terbaru di halaman [Releases](.
   - Atau pilih sendiri: cari nama tempat, pilih dari 11 kota di Indonesia, atau isi lintang dan bujur.
   - Privasi: app hanya menyimpan perkiraan lokasi (sekitar 1 km). Perkiraan itu dan teks pencarian dikirim ke layanan peta Apple untuk mengambil nama tempat. Kalau tidak mau, pilih kota dari daftar.
   - Koreksi −5…+5 menit per sholat, supaya bisa disamakan dengan jadwal masjid setempat.
-- **Menu bar** menampilkan ikon bulan dan sholat berikutnya, misalnya `Ashar 14:51`. Gaya bisa dipilih (mulai 0.4.0): lengkap dengan hitung mundur, ringkas, hitung mundur saja (`2j 17m`), atau ikon saja. Arahkan kursor ke ikon untuk info lengkap.
+- **Menu bar** menampilkan ikon Ka'bah (mulai 0.6.1) dan sholat berikutnya, misalnya `Ashar 14:51`. Gaya bisa dipilih: lengkap (`Ashar 14:51 · 1j 23m`), ringkas, hitung mundur (`Ashar 1j 23m`), atau ikon saja. Arahkan kursor ke ikon untuk info lengkap. Selama Mode Meeting, tulisannya menjadi `Meeting`.
+  - Ikonnya tersembunyi? Buka Sholat Dulu lagi dari Spotlight, dan Pengaturan langsung tampil (mulai 0.6.1).
   - Klik ikonnya untuk membuka **panel kaca** (mulai 0.6.0): sholat berikutnya, sisa waktu, jadwal hari ini, dan Mode Meeting sekali klik.
 - **Pengingat** beberapa menit sebelum azan.
 - **3 azan bawaan** berlisensi bebas yang langsung siap (mulai 0.3.0), plus **Azan sendiri** untuk file pilihanmu.
