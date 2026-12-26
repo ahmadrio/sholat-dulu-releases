@@ -3,11 +3,14 @@
 <h1 align="center">Sholat Dulu</h1>
 
 <p align="center">App menu bar macOS yang mengajak berhenti kerja saat masuk waktu sholat.<br>
-<a href="../../releases/latest"><b>⬇ Unduh versi terbaru</b></a></p>
+<a href="../../releases/latest"><b>⬇ Unduh versi terbaru</b></a> (macOS 26 atau lebih baru)<br>
+macOS 13–25: <a href="https://github.com/ahmadrio/sholat-dulu-releases/releases/tag/v0.5.1">unduh versi 0.5.1</a></p>
 
 Saat waktu sholat tiba, layar dikunci beberapa menit (default 5 menit) dengan latar hijau dan azan. Selama terkunci, keyboard, mouse, dan trackpad tidak berfungsi. Satu-satunya pengecualian adalah tombol volume, supaya azan bisa dikecilkan atau dibisukan.
 
 Repo ini **hanya berisi rilis app**. Unduh versi terbaru di halaman [Releases](../../releases/latest).
+
+> **Mulai 0.6.0, Sholat Dulu butuh macOS 26 atau lebih baru.** Di macOS 13–25, tetap pakai [0.5.1](https://github.com/ahmadrio/sholat-dulu-releases/releases/tag/v0.5.1) dan jangan memasang pembaruan ke 0.6.0, karena app-nya tidak akan bisa dibuka.
 
 ## Fitur
 
@@ -17,24 +20,27 @@ Repo ini **hanya berisi rilis app**. Unduh versi terbaru di halaman [Releases](.
   - Privasi: app hanya menyimpan perkiraan lokasi (sekitar 1 km). Perkiraan itu dan teks pencarian dikirim ke layanan peta Apple untuk mengambil nama tempat. Kalau tidak mau, pilih kota dari daftar.
   - Koreksi −5…+5 menit per sholat, supaya bisa disamakan dengan jadwal masjid setempat.
 - **Menu bar** menampilkan ikon bulan dan sholat berikutnya, misalnya `Ashar 14:51`. Gaya bisa dipilih (mulai 0.4.0): lengkap dengan hitung mundur, ringkas, hitung mundur saja (`2j 17m`), atau ikon saja. Arahkan kursor ke ikon untuk info lengkap.
+  - Klik ikonnya untuk membuka **panel kaca** (mulai 0.6.0): sholat berikutnya, sisa waktu, jadwal hari ini, dan Mode Meeting sekali klik.
 - **Pengingat** beberapa menit sebelum azan.
 - **3 azan bawaan** berlisensi bebas yang langsung siap (mulai 0.3.0), plus **Azan sendiri** untuk file pilihanmu.
-- **Mode Meeting**: saat ada app yang merekam dari mikrofon (misalnya Zoom atau Meet) atau kamera menyala, layar tidak dikunci; cukup muncul banner yang menyebut app-nya. Mendengarkan musik lewat AirPods/headset tidak dihitung, dan app tertentu (misalnya Discord) bisa dikecualikan di Pengaturan → Meeting (mulai 0.4.1, macOS 14+).
+- **Mode Meeting**: saat ada app yang merekam dari mikrofon (misalnya Zoom atau Meet) atau kamera menyala, layar tidak dikunci; cukup muncul banner yang menyebut app-nya. Mendengarkan musik lewat AirPods/headset tidak dihitung, dan app tertentu (misalnya Discord) bisa dikecualikan di Pengaturan → Meeting (mulai 0.4.1).
 - **Semua media berhenti saat azan** (mulai 0.5.0): YouTube, musik, dan video dijeda dari app apa pun, lalu tidak diputar lagi otomatis setelah layar terbuka.
-  - Kalau beberapa app memutar media bersamaan, yang tidak terjeda bisa dibisukan sampai layar terbuka. Aktifkan sekali di Pengaturan → Izin → **Perekaman Audio Sistem** (macOS 14.2+). Tidak ada suara yang direkam atau disimpan.
+  - Kalau beberapa app memutar media bersamaan, yang tidak terjeda bisa dibisukan sampai layar terbuka. Aktifkan sekali di Pengaturan → Izin → **Perekaman Audio Sistem**. Tidak ada suara yang direkam atau disimpan.
   - Izin Musik dan Spotify di Pengaturan → Azan memastikan keduanya ikut dijeda.
-- **Tampilan bisa diatur**: latar warna, foto, atau siluet masjid (default: siluet masjid di atas hijau Islami), plus logo sendiri.
+- **Tampilan bisa diatur**: latar warna, foto, atau siluet masjid (default: siluet masjid di atas hijau Islami), plus logo sendiri. Pratinjaunya tetap terlihat selama kamu mengatur.
 - **Pembaruan dalam app** (mulai 0.2.0): app memeriksa versi baru sekali sehari, atau lewat menu bar → **Periksa pembaruan…**. Pembaruan hanya dipasang setelah kamu setujui, tidak pernah saat layar terkunci, dan hanya kalau tanda tangannya cocok dengan app yang terpasang.
   - Mulai 0.3.1, versi baru diumumkan lewat **banner kecil dengan tombol *Pasang…*** di pojok kanan atas, ditambah notifikasi yang bisa diklik. Pengingat diulang setiap hari sampai dipasang, dan tidak muncul saat meeting atau layar terkunci.
-- **Pintasan standar & VoiceOver** (mulai 0.3.1): ⌘C, ⌘V, ⌘Z di kolom isian, ⌘W untuk menutup dan ⌘, untuk membuka Pengaturan. Slider, pilihan azan, jadwal di menu bar, banner, dan layar kunci dibacakan VoiceOver.
+- **Pintasan standar & VoiceOver** (mulai 0.3.1): ⌘C, ⌘V, ⌘Z di kolom isian, ⌘W untuk menutup dan ⌘, untuk membuka Pengaturan. Slider, pilihan azan, panel menu bar, banner, dan layar kunci dibacakan VoiceOver.
 
 ## Pasang
+
+Butuh **macOS 26 atau lebih baru**. Untuk macOS 13–25, unduh [0.5.1](https://github.com/ahmadrio/sholat-dulu-releases/releases/tag/v0.5.1).
 
 1. Unduh `SholatDulu-x.y.z.zip` dari [Releases](../../releases/latest), lalu buka zip-nya.
 2. Pindahkan **Sholat Dulu.app** ke folder **Applications**.
 3. App belum dinotarisasi Apple, jadi macOS memblokirnya saat pertama kali dibuka. Pilih salah satu cara berikut:
-   - **macOS 15 Sequoia atau lebih baru**: buka app sekali sampai muncul peringatan, lalu klik **Done**. Buka Pengaturan Sistem → Privasi & Keamanan, gulir ke bagian **Security**, klik **Open Anyway**, lalu masukkan kata sandi Mac atau Touch ID. Setelah itu buka app lagi dan pilih **Open Anyway**. Cara klik kanan → Open sudah tidak berlaku di versi ini.
-   - **macOS 13 Ventura dan 14 Sonoma**: klik kanan app → **Open** → **Open**.
+   - **macOS 15 atau lebih baru**: buka app sekali sampai muncul peringatan, lalu klik **Done**. Buka Pengaturan Sistem → Privasi & Keamanan, gulir ke bagian **Security**, klik **Open Anyway**, lalu masukkan kata sandi Mac atau Touch ID. Setelah itu buka app lagi dan pilih **Open Anyway**. Cara klik kanan → Open sudah tidak berlaku di versi ini.
+   - **macOS 13 dan 14** (versi 0.5.1): klik kanan app → **Open** → **Open**.
    - **Semua versi**: jalankan perintah ini di Terminal, lalu buka app seperti biasa.
      ```bash
      xattr -dr com.apple.quarantine "/Applications/Sholat Dulu.app"
@@ -46,11 +52,10 @@ Repo ini **hanya berisi rilis app**. Unduh versi terbaru di halaman [Releases](.
    - **Lokasi (opsional)**: klik **Izinkan lokasi…** supaya jadwal mengikuti kotamu, atau pilih kota sendiri di Pengaturan → Jadwal.
    - **Jalankan saat login**: biarkan menyala.
 
-Butuh macOS 13 Ventura atau lebih baru.
-
 ### Memperbarui
 
-- **Versi 0.2.0 atau lebih baru**: menu bar → **Pasang pembaruan** (atau **Periksa pembaruan…** kalau belum muncul). Pengaturan, file azan, dan izin tetap.
+- **macOS 13–25**: berhenti di 0.5.1. Jangan memasang 0.6.0 atau yang lebih baru.
+- **Versi 0.2.0 atau lebih baru, di macOS 26 ke atas**: menu bar → **Pasang pembaruan** (atau **Periksa pembaruan…** kalau belum muncul). Pengaturan, file azan, dan izin tetap.
 - **Versi 0.1.0**: unduh dan pasang versi terbaru secara manual sekali (timpa app lama di Applications). Pembaruan berikutnya bisa dipasang langsung dari app.
 
 > **Pengguna 0.3.0 disarankan segera memperbarui ke 0.3.1.** Di 0.3.0, menekan Caps Lock saat layar terkunci bisa membuat app tertutup sendiri di macOS terbaru, sehingga kunci selesai lebih awal dan app hilang dari menu bar.
