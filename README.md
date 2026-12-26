@@ -1,4 +1,4 @@
-<p align="center"><img src="social-preview.png" width="100%" alt="Sholat Dulu: berhenti sejenak saat masuk waktu sholat"></p>
+<p align="center"><img src="social-preview.png" width="100%" alt="Sholat Dulu: menu bar menghitung mundur ke Ashar, lalu layar Mac terkunci hijau dengan timer saat waktu sholat masuk"></p>
 
 <h1 align="center">Sholat Dulu</h1>
 
